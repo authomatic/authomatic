@@ -127,7 +127,7 @@ first. The project is hosted on
 Usage
 =====
 
-Read the exhaustive documentation at http://authomatic.github.io/authomatic.
+Refer to the detailed documentation at http://authomatic.github.io/authomatic.
 
 Changelog
 =========
