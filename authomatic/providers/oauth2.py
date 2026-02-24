@@ -974,6 +974,8 @@ class Facebook(OAuth2):
 
     @staticmethod
     def _x_user_parser(user, data):
+        user.email = data.get("email") # this line is added
+        
         _birth_date = data.get("birthday")
         if _birth_date:
             try:
