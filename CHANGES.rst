@@ -109,7 +109,7 @@ Miscellaneous:
 - Release-preparations:
   Do not include tests, examples and doc in egg/wheel;
   fix travis, add auto-deploy for PyPI and docs;
-  enhance internal package setup, overall cleanup and update metdadata.
+  enhance internal package setup, overall cleanup and update metadata.
 
 
 Version 0.1.0
@@ -126,7 +126,7 @@ Version 0.1.0
 * Removed support for :attr:`.User.country` and :attr:`.User.city` from
   :class:`.oauth1.Twitter` and :class:`.oauth2.GitHub` providers.
 * Removed support for :attr:`.User.link` and :attr:`.User.picture` from
-  :class:`.oauth1.Tumbler` provider.
+  :class:`.oauth1.Tumblr` provider.
 * Removed support for :attr:`.User.username` and added support for
   :attr:`.User.birth_date` to :class:`.oauth2.Facebook` provider.
 * :class:`.oauth2.Facebook` provider now uses ``v2`` api for user info request.
@@ -195,7 +195,7 @@ Version 0.0.8
 * Added the ``supported_user_attributes`` to tested provider classes.
 * The :class:`.oauth2.Facebook` provider now populates the :attr:`.User.city`
   and :attr:`.User.country` properties.
-* The :class:`.oauth2.Google` prowider now uses
+* The :class:`.oauth2.Google` provider now uses
   ``https://www.googleapis.com/plus/v1/people/me`` as the ``user_info_url`` instead of
   the deprecated ``https://www.googleapis.com/oauth2/v3/userinfo``. Also the
   ``user_info_scope`` reflects these changes.
