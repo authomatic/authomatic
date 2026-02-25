@@ -1,15 +1,18 @@
 {# index.html #}
 {% extends "base.html" %}
 {% block body %}
+<h1>Authomatic Example</h1>
 
-    <!--Links to the login handler-->
-    Login with <a href="login/fb">Facebook</a>.<br />
-    Login with <a href="login/tw">Twitter</a>.<br />
-    
-    <!--OpenID form-->
-    <form action="login/oi">
-        <input type="text" name="id" value="me.yahoo.com" />
-        <input type="submit" value="Authenticate With OpenID">
-    </form>
+<p>Login with:</p>
+<ul>
+    <li><a href="login/fb">Facebook</a></li>
+    <li><a href="login/tw">Twitter</a></li>
+</ul>
+
+<p>Or use OpenID:</p>
+<form action="login/oi">
+    <input type="text" name="id" value="me.yahoo.com" placeholder="OpenID Identifier" />
+    <input type="submit" value="Authenticate">
+</form>
 
 {% endblock %}

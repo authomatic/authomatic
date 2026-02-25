@@ -490,7 +490,7 @@ class OAuth2(providers.AuthorizationProvider):
             self.credentials.refresh_token = refresh_token
             self.credentials.expire_in = response.data.get("expires_in")
             self.credentials.token_type = response.data.get("token_type", "")
-            # sWe don't need these two guys anymore.
+            # We don't need these two guys anymore.
             self.credentials.consumer_key = ""
             self.credentials.consumer_secret = ""
 

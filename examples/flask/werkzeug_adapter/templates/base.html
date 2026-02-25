@@ -3,6 +3,16 @@
 <html>
     <head>
         <title>Authomatic Flask Example</title>
+        <style>
+            body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; background: #f4f7f6; color: #333; }
+            h1 { color: #2c3e50; }
+            a { color: #3498db; text-decoration: none; font-weight: bold; }
+            a:hover { text-decoration: underline; }
+            form { border: 1px solid #ddd; padding: 20px; background: #fff; border-radius: 8px; margin-top: 20px; }
+            input[type="text"] { padding: 8px; border: 1px solid #ccc; border-radius: 4px; width: 250px; }
+            input[type="submit"] { padding: 8px 16px; background: #3498db; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+            input[type="submit"]:hover { background: #2980b9; }
+        </style>
     </head>
     <body>
         {% block body %}{% endblock %}
