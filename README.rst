@@ -25,12 +25,12 @@ Authomatic
   - Mentor: Jens Klein
   - This package was included in the GSOC '25 program with the Plone Foundation. This 2.0 release was a major aspect to the project.
 
-This 2.0 Release contains major breaking changes that will be incorperated into the official changelog soon.
+This 2.0 Release contains major breaking changes that will be incorporated into the official changelog soon.
 These changes include the following: 
   - Removed Travis CI 
-  - Removed Python Support for version < Python 3.10
+  - Removed Python Support for versions earlier than Python 3.10
   - Removed Support for Deprecated OAuth1 authentication Flow 
-   - Includes all OAuth1 Provders:
+   - Includes all OAuth1 Providers:
     - Bitbucket
     - Flickr
     - Meetup
@@ -43,7 +43,7 @@ These changes include the following:
     - Xing
     - Yahoo
    - Removed OpenID support
-   - The following Providers were updated to OAuth2 Authenication FLow and classes added to OAuth2.py:
+   - The following Providers were updated to OAuth2 Authentication Flow and classes added to OAuth2.py:
     - Bitbucket
     - Twitter/x
     - Tumblr
