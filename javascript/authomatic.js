@@ -45,6 +45,16 @@ npm install -g coffeedoc
     onAccessComplete: null
   };
 
+  /**
+ * Logs messages to the console when logging is enabled.
+ *
+ * This function prefixes all log messages with "Authomatic:"
+ * and forwards the arguments to console.log if available.
+ *
+ * @param {...any} args - Messages or values to log.
+ * @returns {void}
+ */
+
   log = function() {
     var args, _ref;
 
@@ -53,6 +63,17 @@ npm install -g coffeedoc
       return typeof console !== "undefined" && console !== null ? console.log.apply(console, ['Authomatic:'].concat(__slice.call(args))) : void 0;
     }
   };
+
+  /**
+ * Opens a centered popup window for authentication.
+ *
+ * Calculates popup dimensions using globalOptions,
+ * centers the popup on the screen, logs the action,
+ * and triggers the onPopupOpen callback if defined.
+ *
+ * @param {string} url - The URL to open in the popup window.
+ * @returns {Window|null} The created popup window instance.
+ */
 
   openWindow = function(url) {
     var height, left, settings, top, width;
