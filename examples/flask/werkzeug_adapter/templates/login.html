@@ -35,7 +35,7 @@
                     Damn that error: {{ response.data.error }}!
                 {% endif %}
                 
-                {% if response.data.feed.data %}
+                {% if response.data.feed and response.data.feed.data %}
                     Your 5 most recent statuses:<br />
                     
                     {% for status in response.data.feed.data %}
